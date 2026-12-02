@@ -12,6 +12,11 @@ Dieses Repo ist öffentlich: keine Zugangsdaten oder Vertrauliches ablegen.
 - 12 Skills aus https://github.com/mattpocock/skills (MIT, siehe `THIRD_PARTY/`): grill-me, grilling, handoff, teach,
   wait-what, writing-for-agents, retro, research, prototype, improve-codebase-architecture, codebase-design, domain-modeling
 
+- `gamemaker-expert` aus https://github.com/leihaht/gamemaker-skills (MIT)
+- 4 Audio-Plugin-Validierungs-Skills (validate-vst3, validate-pluginval, validate-vst3-editorhost, validate-clap)
+  aus https://github.com/iPlug3/audio-plugin-dev-skills (MIT)
+- 10 Compose-/Kotlin-Skills aus https://github.com/chrisbanes/skills (Apache-2.0)
+
 ## Nicht hier, sondern per Plugin im Setup-Script
 - Superpowers (`obra/superpowers`), weil es einen SessionStart-Hook braucht.
 
