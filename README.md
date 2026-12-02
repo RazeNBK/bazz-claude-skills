@@ -9,6 +9,9 @@ Dieses Repo ist öffentlich: keine Zugangsdaten oder Vertrauliches ablegen.
 - `gamedev-router` + Unreal-, Disziplin- und Workflow-Skills (28 Ordner) – aus
   https://github.com/gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, siehe `THIRD_PARTY/`)
 
+- 12 Skills aus https://github.com/mattpocock/skills (MIT, siehe `THIRD_PARTY/`): grill-me, grilling, handoff, teach,
+  wait-what, writing-for-agents, retro, research, prototype, improve-codebase-architecture, codebase-design, domain-modeling
+
 ## Nicht hier, sondern per Plugin im Setup-Script
 - Superpowers (`obra/superpowers`), weil es einen SessionStart-Hook braucht.
 
