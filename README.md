@@ -1,4 +1,4 @@
-# meine-claude-skills
+# bazz-claude-skills
 
 Zentrale Skill-Bibliothek für Claude Code. Jeder Ordner unter `skills/` enthält eine `SKILL.md`.
 Ein Setup-Script der Cloud-Umgebung kopiert sie bei jeder neuen Session nach `~/.claude/skills/`.
