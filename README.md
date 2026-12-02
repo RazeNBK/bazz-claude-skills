@@ -20,6 +20,8 @@ Dieses Repo ist öffentlich: keine Zugangsdaten oder Vertrauliches ablegen.
 - `webapp-testing` aus https://github.com/anthropics/skills (Playwright-Tests für lokale Web-UIs)
 - `testing-setup` aus https://github.com/android/skills (Google, Apache-2.0, Android-Teststrategie)
 
+- `log-triage` (eigener Skill): lange Build-/Test-Ausgaben in Datei speichern, Exitcode behalten, nur Fehlerstellen lesen
+
 ## Nicht hier, sondern per Plugin im Setup-Script
 - Superpowers (`obra/superpowers`), weil es einen SessionStart-Hook braucht.
 
