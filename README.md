@@ -17,6 +17,9 @@ Dieses Repo ist öffentlich: keine Zugangsdaten oder Vertrauliches ablegen.
   aus https://github.com/iPlug3/audio-plugin-dev-skills (MIT)
 - 10 Compose-/Kotlin-Skills aus https://github.com/chrisbanes/skills (Apache-2.0)
 
+- `webapp-testing` aus https://github.com/anthropics/skills (Playwright-Tests für lokale Web-UIs)
+- `testing-setup` aus https://github.com/android/skills (Google, Apache-2.0, Android-Teststrategie)
+
 ## Nicht hier, sondern per Plugin im Setup-Script
 - Superpowers (`obra/superpowers`), weil es einen SessionStart-Hook braucht.
 
